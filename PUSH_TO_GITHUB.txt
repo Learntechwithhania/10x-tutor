@@ -1,0 +1,45 @@
+╔══════════════════════════════════════════════════════════════╗
+║        COPY-PASTE THESE COMMANDS IN YOUR TERMINAL           ║
+╚══════════════════════════════════════════════════════════════╝
+
+STEP 1: Open Terminal/CMD in this folder
+────────────────────────────────────────────────────────────────
+
+STEP 2: Copy-paste this command (replace YOUR_USERNAME):
+────────────────────────────────────────────────────────────────
+
+git remote add origin https://github.com/YOUR_USERNAME/10x-tutor.git
+
+
+STEP 3: Copy-paste this command:
+────────────────────────────────────────────────────────────────
+
+git push -u origin main
+
+
+When it asks for credentials:
+• Username: [Your GitHub username]
+• Password: [Your Personal Access Token]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+QUICK TOKEN SETUP (if you don't have one):
+────────────────────────────────────────────────────────────────
+1. Visit: https://github.com/settings/tokens
+2. Click: "Generate new token (classic)"
+3. Name: deploy
+4. Check: ✓ repo
+5. Generate → Copy the token
+6. Use this token as password
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AFTER PUSHING TO GITHUB:
+────────────────────────────────────────────────────────────────
+1. Open: https://vercel.com/new
+2. Login with GitHub
+3. Import "10x-tutor"
+4. Click "Deploy"
+5. Get your live link! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
